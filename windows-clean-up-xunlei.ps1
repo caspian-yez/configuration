@@ -1,4 +1,6 @@
 Get-AppxPackage -Name 'ThunderShell' | Remove-AppxPackage
+Get-AppxPackage -Name 'ThunderExt1' | Remove-AppxPackage
+Get-AppxPackage -Name 'ThunderExt2' | Remove-AppxPackage
 Stop-Service -Name "XLServicePlatform"
 Set-Service -Name "XLServicePlatform" -StartupType Manual
 Remove-Item "$env:APPDATA\Microsoft\Internet Explorer\Quick Launch\User Pinned\TaskBar\迅雷.lnk"
